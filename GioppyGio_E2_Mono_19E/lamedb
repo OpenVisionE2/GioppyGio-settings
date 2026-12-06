@@ -19,7 +19,7 @@ transponders
 	s 12382000:27500000:0:3:192:2:0:1:2:0:2
 /
 00c00000:000c:0085
-	s 12304000:27500000:0:9:192:2:0:1:1:0:2
+	s 12305200:27500000:0:9:192:2:0:1:1:0:2
 /
 00c00000:000d:0085
 	s 11992000:27500000:0:9:192:2:0:1:1:0:2
@@ -66,6 +66,9 @@ transponders
 00c00000:03f6:0001
 	s 11406000:22000000:1:4:192:2:0
 /
+00c00000:03f8:0001
+	s 11435600:22000000:1:2:192:2:0:1:2:0:2
+/
 00c00000:03f9:0001
 	s 11464000:22000000:0:2:192:2:0:1:2:0:2
 /
@@ -106,7 +109,7 @@ transponders
 	s 11052000:22000000:0:2:192:2:0:1:2:0:2
 /
 00c00000:0410:0001
-	s 11067000:22000000:1:4:192:2:0
+	s 11067500:22000000:1:4:192:2:0
 /
 00c00000:0411:0001
 	s 11082000:22000000:0:3:192:2:0:1:2:0:2
@@ -174,9 +177,6 @@ transponders
 00c00000:0431:0001
 	s 12109000:27500000:0:3:192:2:0
 /
-00c00000:0432:0001
-	s 11895000:29700000:1:2:192:2:0:1:2:0:2
-/
 00c00000:0434:0001
 	s 11934000:29700000:1:2:192:2:0:1:2:0:2
 /
@@ -216,6 +216,9 @@ transponders
 00c00000:0449:0001
 	s 12343000:27500000:0:9:192:2:0:1:1:0:2
 /
+00c00000:044a:0001
+	s 12363700:27500000:1:3:192:2:0
+/
 00c00000:044c:0001
 	s 12402000:29700000:1:2:192:2:0:1:2:0:2
 /
@@ -252,14 +255,8 @@ transponders
 00c00000:04b1:0001
 	s 12421000:27500000:0:3:192:2:0
 /
-00c00000:2b5c:013e
-	s 10727000:30000000:0:3:192:2:0:1:2:0:2
-/
 00c0adae:0001:0001
 	s 11694000:940000:1:1:192:2:0
-/
-00c0cd7a:03f8:0000
-	s 11435600:22000000:1:2:192:2:0:1:2:0:2
 /
 end
 services
@@ -270,8 +267,8 @@ p:Kabelkiosk,C:0,f:8
 Beate-Uhse.TV
 p:Sky Deutschland,C:0,f:8
 008d:00c00000:0002:0085:25:0:0
-Sky Sport Mix
-p:Sky Deutschland,C:0,f:8
+Sky Sport Mix HD
+p:Sky Deutschland,C:0009,f:8
 0093:00c00000:0002:0085:25:0:0
 Sky 1 HD Germany
 p:Kabelkiosk,C:0,f:8
@@ -287,9 +284,6 @@ p:Sky Deutschland,C:0,f:8
 0192:00c00000:0002:0085:1:0:0
 Crime + Investigation Germany
 p:Sky Deutschland,C:0,f:8
-0206:00c00000:0002:0085:1:0:0
-Romance TV HD
-p:Kabelkiosk,C:0,f:8
 0206:00c00000:0002:0085:25:0:0
 Romance TV HD
 p:Sky Deutschland,C:0,f:8
@@ -310,9 +304,6 @@ Sky Sport Austria 1 HD
 p:Sky Deutschland,C:0,f:8
 0091:00c00000:0004:0085:25:0:0
 Sky Sport Premier League HD
-p:Sky Deutschland,C:0,f:8
-00dd:00c00000:0004:0085:1:0:0
-Sky Sport Top Event
 p:Sky Deutschland,C:0,f:8
 0129:00c00000:0004:0085:25:0:0
 Sky Sport Bundesliga 4 HD
@@ -345,7 +336,7 @@ p:BetaDigital,f:8
 Handystar TV
 p:BetaDigital,f:8
 02fc:00c00000:0005:0085:25:0:0
-Anixe TV
+Anixe HD
 p:BetaDigital,f:8
 0304:00c00000:0005:0085:1:0:0
 TLC Germany
@@ -368,9 +359,6 @@ p:Sky Deutschland,C:0,f:8
 0076:00c00000:0006:0085:25:0:0
 Sky Nature HD Germany
 p:Kabelkiosk,C:0,f:8
-0081:00c00000:0006:0085:25:0:0
-Sky Sport Top Event HD
-p:Sky Deutschland,C:0,f:8
 0082:00c00000:0006:0085:25:0:0
 National Geographic HD Germany
 p:Sky Deutschland,C:0,f:8
@@ -440,9 +428,9 @@ p:Sky Deutschland,C:0,f:8
 0103:00c00000:000b:0085:1:0:0
 Sky Sport Austria 4
 p:Sky Deutschland,C:0,f:8
-010d:00c00000:000b:0085:1:0:0
-Sky Sport 10 HD Germany
-p:Sky Deutschland,C:0,f:8
+010d:00c00000:000b:0085:25:0:0
+Sky Sport 10
+p:Sky Deutschland,C:0009,f:8
 010f:00c00000:000b:0085:1:0:0
 Sky Sport Bundesliga 10
 p:Sky Deutschland,C:0,f:8
@@ -473,6 +461,9 @@ p:Sky Deutschland,C:0,f:8
 007e:00c00000:000c:0085:25:0:0
 Sky Sci-Fi Germany
 p:Sky Deutschland,C:0,f:8
+007e:00c00000:000c:0085:1:0:0
+Sky Sci-Fi Germany
+p:Sky Deutschland,C:0009,f:8
 0105:00c00000:000c:0085:1:0:0
 Sky Sport Austria 7 HD
 p:SKY,C:0,f:8
@@ -499,7 +490,7 @@ Sky Cinema Blockbuster
 p:Sky Deutschland,C:0,f:8
 0070:00c00000:000d:0085:25:0:0
 Sky Documentaries HD Germany
-p:Kabelkiosk,C:0,f:8
+p:Sky Deutschland,C:098c,C:098d,C:09f0,f:8
 0072:00c00000:000d:0085:25:0:0
 Sky Sport Tennis HD Germany
 p:Sky Deutschland,C:0,f:8
@@ -526,9 +517,6 @@ Universal HD Germany
 p:Sky Deutschland,C:0,f:8
 007b:00c00000:0010:0085:1:0:0
 Warner TV Serie HD
-p:Sky Deutschland,C:0,f:8
-0089:00c00000:0010:0085:25:0:0
-Sky Documentaries HD Germany
 p:Sky Deutschland,C:0,f:8
 0151:00c00000:0010:0085:25:0:0
 Sky Sport Bundesliga 8 HD
@@ -586,19 +574,19 @@ Al Jazeera English HD
 p:Al Jazeera,f:8
 13ba:00c00000:03ea:0001:31:0:0
 Aragon TV HD
-p:Boobles,C:0,f:8
+p:Boobles,C:0018,f:8
 13bb:00c00000:03ea:0001:31:0:0
 IB Sat
-p:Boobles,C:0,f:8
+p:Boobles,C:0018,f:8
 13bc:00c00000:03ea:0001:31:0:0
 La 7 Castillaleon
-p:Boobles,C:0,f:8
+p:Boobles,C:0018,f:8
 13bd:00c00000:03ea:0001:31:0:0
 Extremadura TV
-p:Boobles,C:0,f:8
+p:Boobles,C:0018,f:8
 13be:00c00000:03ea:0001:31:0:0
 TVG 1
-p:Boobles,C:0,f:8
+p:Boobles,C:0018,f:8
 33a6:00c00000:03eb:0001:1:0:0
 Lilo.TV
 p:,f:8
@@ -904,6 +892,21 @@ Movistar Comedia
 p:Movistar+,C:0018,f:8
 760e:00c00000:03f6:0001:1:0:0
 Movistar+ Documentales
+p:Movistar+,C:0018,f:8
+7853:00c00000:03f8:0001:25:0:0
+Movistar Golf HD
+p:Movistar+,C:0018,f:8
+7854:00c00000:03f8:0001:25:0:0
+Caza y Pesca HD
+p:Movistar+,C:0018,f:8
+7855:00c00000:03f8:0001:25:0:0
+Movistar Deportes 1 HD
+p:Movistar+,C:0018,f:8
+7857:00c00000:03f8:0001:25:0:0
+Movistar Vamos 3 HD
+p:Movistar+,C:0018,f:8
+785f:00c00000:03f8:0001:25:0:0
+Movistar+ Documentales HD
 p:Movistar+,C:0018,f:8
 ef74:00c00000:03f9:0001:25:0:0
 Sat 1 HD
@@ -1247,9 +1250,6 @@ p:ARD Digital,f:8
 28a4:00c00000:040f:0001:2:0:0
 BR24
 p:ARD Digital,f:8
-28a6:00c00000:040f:0001:2:0:0
-BR Schlager
-p:ARD Digital,f:8
 28a8:00c00000:040f:0001:2:0:0
 BR-Heimat
 p:ARD Digital,f:8
@@ -1373,14 +1373,17 @@ p:TSA,f:8
 7a4d:00c00000:0410:0001:25:0:0
 Anewz
 p:TSA,f:8
-7a4e:00c00000:0410:0001:25:0:0
-Daystar HD
-p:TSA,f:8
 7a76:00c00000:0410:0001:1:0:0
 CNBC Europe
 p:TSA,f:8
+7a77:00c00000:0410:0001:25:0:0
+Daystar HD
+p:TSA,f:8
 7a78:00c00000:0410:0001:25:0:0
 Telesur English
+p:TSA,f:8
+7a7a:00c00000:0410:0001:1:0:0
+Euronews German
 p:TSA,f:8
 2e87:00c00000:0411:0001:25:0:0
 RTL HD Österreich
@@ -1671,7 +1674,7 @@ p:BetaDigital,f:8
 Telegold 2
 p:BetaDigital,f:8
 157e:00c00000:041f:0001:25:0:0
-1-2-3.tv HD
+123.live
 p:BetaDigital,f:8
 157f:00c00000:041f:0001:25:0:0
 Deluxe Music HD
@@ -1832,9 +1835,6 @@ p:ARD Digital,f:8
 28f0:00c00000:0425:0001:2:0:0
 MDR AKTUELL
 p:ARD Digital,f:8
-28f1:00c00000:0425:0001:2:0:0
-MDR KLASSIK
-p:ARD Digital,f:8
 28f4:00c00000:0425:0001:2:0:0
 rbb24 Inforadio
 p:ARD Digital,f:8
@@ -1943,6 +1943,9 @@ p:GLOBECAST,f:8
 1651:00c00000:042c:0001:25:0:0
 CGTN Français HD
 p:GLOBECAST,f:8
+1c21:00c00000:0430:0001:1:0:0
+France 3 Alpes
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
 200c:00c00000:0430:0001:1:0:0
 NRJ Hits
 p:Canal+ France,C:0,f:8
@@ -2000,48 +2003,24 @@ p:SES,f:8
 6e47:00c00000:0431:0001:1:0:0
 Serien+
 p:SES,f:8
-206d:00c00000:0432:0001:25:0:0
-BFM TV HD
-p:Canal+ France,C:0,f:8
-206f:00c00000:0432:0001:25:0:0
-BFM Business
-p:Canal+ France,C:0,f:8
-2071:00c00000:0432:0001:25:0:0
-Canal+ Live 7
-p:Canal+ France,C:0,f:8
-2072:00c00000:0432:0001:25:0:0
-Canal+ Live 8
-p:Canal+ France,C:0,f:8
-2073:00c00000:0432:0001:25:0:0
-Canal+ Live 9
-p:Canal+ France,C:0,f:8
-2075:00c00000:0432:0001:25:0:0
-RMC Story
-p:Canal+ France,C:0,f:8
-2076:00c00000:0432:0001:25:0:0
+1db3:00c00000:0434:0001:25:0:0
 L´Equipe TV
-p:Canal+ France,C:0,f:8
-207a:00c00000:0432:0001:25:0:0
-Canal+ Grand Ecran
-p:Canal+ France,C:0,f:8
-207b:00c00000:0432:0001:1:0:0
-France 3 Aquitaine
-p:Canal+ France,C:0,f:8
-207c:00c00000:0432:0001:25:0:0
-Canal+ Live 10
-p:Canal+ France,C:0,f:8
-207d:00c00000:0432:0001:31:0:0
-Canal+ Box Office UHD
-p:Canal+ France,C:0,f:8
-207e:00c00000:0432:0001:25:0:0
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
+1db4:00c00000:0434:0001:25:0:0
+BFM TV HD
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
+1db6:00c00000:0434:0001:25:0:0
+RMC Story
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
+1db7:00c00000:0434:0001:25:0:0
+Canal+ Live 5
+p:CSAT,C:0018,f:8
+1db8:00c00000:0434:0001:25:0:0
 Canal+ Live 6
-p:Canal+ France,C:0,f:8
-2081:00c00000:0432:0001:25:0:0
-Arte HD
-p:Canal+ France,C:0,f:8
-2083:00c00000:0432:0001:25:0:0
-Gulli HD
-p:Canal+ France,C:0,f:8
+p:CSAT,C:0018,f:8
+1dbb:00c00000:0434:0001:25:0:0
+Canal+ Live 7
+p:CSAT,C:0018,f:8
 22c5:00c00000:0434:0001:25:0:0
 MTV HD France
 p:Canal+ France,C:0,f:8
@@ -2051,26 +2030,11 @@ p:Canal+ France,f:8
 22c9:00c00000:0434:0001:1:0:0
 France 3 Picardie
 p:Canal+ France,C:0,f:8
-22ca:00c00000:0434:0001:25:0:0
-France 3 Paris Ile-de-France
-p:Canal+ France,C:0,f:8
-22cc:00c00000:0434:0001:25:0:0
-France 3 Poitou-Charentes
-p:Canal+ France,C:0,f:8
 22cd:00c00000:0434:0001:25:0:0
 Canal+ Promo
 p:Canal+ France,f:8
 22ce:00c00000:0434:0001:25:0:0
 Canal+ Docs
-p:Canal+ France,C:0,f:8
-22cf:00c00000:0434:0001:25:0:0
-France 3 Champagne-Ardennes
-p:Canal+ France,C:0,f:8
-22d0:00c00000:0434:0001:25:0:0
-France 3 Haute-Normandie
-p:Canal+ France,C:0,f:8
-22d1:00c00000:0434:0001:25:0:0
-France 3 Alsace
 p:Canal+ France,C:0,f:8
 22d2:00c00000:0434:0001:1:0:0
 France 3 Midi-Pyrénées
@@ -2087,26 +2051,8 @@ p:Canal+ France,C:0,f:8
 22da:00c00000:0434:0001:25:0:0
 France 3 Bourgogne
 p:Canal+ France,C:0,f:8
-22db:00c00000:0434:0001:25:0:0
-France 3 Alpes
-p:Canal+ France,C:0,f:8
-22dc:00c00000:0434:0001:25:0:0
-France 3 Limousin
-p:Canal+ France,C:0,f:8
-22dd:00c00000:0434:0001:25:0:0
-France 3 Lorraine
-p:Canal+ France,C:0,f:8
 22de:00c00000:0434:0001:25:0:0
 Novo 19
-p:Canal+ France,C:0,f:8
-22df:00c00000:0434:0001:25:0:0
-France 3 Nouvelle Aquitaine
-p:Canal+ France,C:0,f:8
-22e0:00c00000:0434:0001:25:0:0
-France 3 Orléans
-p:Canal+ France,C:0,f:8
-22e1:00c00000:0434:0001:25:0:0
-France 3 Nice
 p:Canal+ France,C:0,f:8
 6fec:00c00000:0436:0001:25:0:0
 Comedy Central HD Germany
@@ -2177,14 +2123,53 @@ p:ProSiebenSat.1,f:8
 4e2a:00c00000:043a:0001:1:0:0
 SAT.1 RhlPf/Hessen
 p:ProSiebenSat.1,f:8
+20d1:00c00000:043c:0001:1:0:0
+France 3 Nord Pas-de-Calais
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
+20d2:00c00000:043c:0001:1:0:0
+France 3 Orléans
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
+20d3:00c00000:043c:0001:1:0:0
+France 3 Aquitaine
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
+20d4:00c00000:043c:0001:25:0:0
+France 3 Limousin
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
+20d7:00c00000:043c:0001:25:0:0
+Novelas+
+p:CSAT,C:0018,f:8
+20d8:00c00000:043c:0001:25:0:0
+Dorcel XXX HD
+p:Canal Digitaal,C:0005,C:0018,f:8
+20d9:00c00000:043c:0001:25:0:0
+RFM TV HD
+p:Canal Digitaal,C:0005,C:0018,f:8
+20da:00c00000:043c:0001:25:0:0
+TV Breizh HD
+p:CSAT,C:0018,f:8
+20db:00c00000:043c:0001:25:0:0
+Planète+ A&E HD
+p:Canal Digitaal,C:0005,C:0018,f:8
+20dc:00c00000:043c:0001:25:0:0
+Piwi+ HD
+p:Canal Digitaal,C:0005,C:0018,f:8
+20dd:00c00000:043c:0001:25:0:0
+Planète+ C.I. HD
+p:Canal Digitaal,C:0005,C:0018,f:8
+20df:00c00000:043c:0001:25:0:0
+Melody HD
+p:Canal Digitaal,C:0005,C:0018,f:8
+20e2:00c00000:043c:0001:25:0:0
+Nickelodeon HD France
+p:Canal Digitaal,C:0005,C:0018,f:8
+20e3:00c00000:043c:0001:25:0:0
+Canal+ Live 4
+p:CSAT,C:0018,f:8
 24bd:00c00000:043c:0001:1:0:0
 France 3 Provence-Alpes
 p:Canal+ France,C:0,f:8
 24be:00c00000:043c:0001:25:0:0
 Eurosport 2 HD
-p:Canal+ France,C:0,f:8
-24c1:00c00000:043c:0001:25:0:0
-Planète+ C.I. HD
 p:Canal+ France,C:0,f:8
 24c6:00c00000:043c:0001:25:0:0
 Trace Urban HD
@@ -2195,33 +2180,6 @@ p:Canal+ France,C:0,f:8
 24c9:00c00000:043c:0001:25:0:0
 France 3 Auvergne
 p:Canal+ France,C:0,f:8
-24cc:00c00000:043c:0001:25:0:0
-Melody HD
-p:Austriasat,C:0,f:8
-24cd:00c00000:043c:0001:25:0:0
-Nickelodeon HD France
-p:Austriasat,C:0,f:8
-24ce:00c00000:043c:0001:25:0:0
-Dorcel XXX HD
-p:Austriasat,C:0,f:8
-24cf:00c00000:043c:0001:25:0:0
-Dorcel TV HD
-p:Austriasat,C:0,f:8
-24d0:00c00000:043c:0001:25:0:0
-Canal+ Live 5
-p:Canal+ France,C:0,f:8
-24d1:00c00000:043c:0001:25:0:0
-Canal+ Live 4
-p:Canal+ France,C:0,f:8
-24d2:00c00000:043c:0001:25:0:0
-Piwi+ HD
-p:Austriasat,C:0,f:8
-24d3:00c00000:043c:0001:25:0:0
-RFM TV HD
-p:Austriasat,C:0,f:8
-24d5:00c00000:043c:0001:25:0:0
-Planète+ A&E HD
-p:Austriasat,C:0,f:8
 2456:00c00000:0440:0001:25:0:0
 OCS
 p:Canal+ France,C:0,f:8
@@ -2257,9 +2215,6 @@ France 4 HD
 p:Austriasat,C:0,f:8
 2469:00c00000:0440:0001:25:0:0
 France 3 Rhone-Alpes
-p:Canal+ France,C:0,f:8
-246a:00c00000:0440:0001:25:0:0
-France 3 Nord Pas-de-Calais
 p:Canal+ France,C:0,f:8
 2ee3:00c00000:0441:0001:1:0:0
 RTL Television
@@ -2300,6 +2255,9 @@ p:CBC,f:8
 2f3b:00c00000:0441:0001:2:0:0
 TOGGO Radio
 p:RTL Deutschland,f:8
+2329:00c00000:0442:0001:25:0:0
+Canal+ Grand Ecran
+p:CSAT,C:0018,f:8
 232a:00c00000:0442:0001:1:0:0
 T18
 p:Canal+ France,C:0,f:8
@@ -2312,9 +2270,6 @@ p:Canal+ France,C:0,f:8
 232e:00c00000:0442:0001:25:0:0
 Planète+ HD
 p:Canal+ France,C:0,f:8
-232f:00c00000:0442:0001:1:0:0
-France 3 Caen
-p:Canal+ France,C:0,f:8
 2330:00c00000:0442:0001:25:0:0
 France 5 HD
 p:Canal+ France,C:0,f:8
@@ -2323,9 +2278,6 @@ LCI HD
 p:Canal+ France,C:0,f:8
 2332:00c00000:0442:0001:25:0:0
 Infosport+ HD
-p:Canal+ France,C:0,f:8
-2333:00c00000:0442:0001:1:0:0
-France 3 Nantes
 p:Canal+ France,C:0,f:8
 2335:00c00000:0442:0001:25:0:0
 CStar HD
@@ -2441,42 +2393,69 @@ p:,f:8
 23ee:00c00000:0446:0001:2:0:0
 BEUR FM
 p:,f:8
-427c:00c00000:0446:0001:25:0:0
-Automoto La Chaine
-p:Canal+ France,C:0,f:8
-427d:00c00000:0446:0001:25:0:0
-AB 1
-p:Bis,C:0,f:8
-427e:00c00000:0446:0001:25:0:0
+24b9:00c00000:0446:0001:25:0:0
 Animaux HD
-p:Bis,C:0,f:8
-4282:00c00000:0446:0001:25:0:0
-Toute l´Histoire
-p:Bis,C:0,f:8
-4285:00c00000:0446:0001:25:0:0
-Seasons HD
-p:Canal+ France,C:0,f:8
-4286:00c00000:0446:0001:25:0:0
+p:Canal Digitaal,C:0005,C:0018,f:8
+24ba:00c00000:0446:0001:25:0:0
 Action HD
-p:Canal+ France,C:0,f:8
-428b:00c00000:0446:0001:25:0:0
-RTL 9
-p:Bis,C:0,f:8
-428c:00c00000:0446:0001:25:0:0
+p:Canal Digitaal,C:0005,C:0018,f:8
+24bb:00c00000:0446:0001:25:0:0
+RTL 9 HD
+p:Canal+ France,C:0005,C:0018,f:8
+24bc:00c00000:0446:0001:25:0:0
+AB 1
+p:Canal Digitaal,C:0005,C:0018,f:8
+24bf:00c00000:0446:0001:25:0:0
 Chasse et Pêche
-p:Canal+ France,C:0,f:8
-428e:00c00000:0446:0001:25:0:0
+p:Canal Digitaal / Canal+ France,C:0005,C:0018,f:8
+24c0:00c00000:0446:0001:25:0:0
+Seasons HD
+p:Canal Digitaal,C:0005,C:0018,f:8
+24c1:00c00000:0446:0001:25:0:0
+Histoire HD
+p:CSAT,C:0018,f:8
+24c2:00c00000:0446:0001:25:0:0
 Canal J HD
-p:Austriasat,C:0,f:8
-428f:00c00000:0446:0001:25:0:0
-6ter
-p:Canal+ France,C:0,f:8
-4290:00c00000:0446:0001:25:0:0
-Franceinfo: HD
-p:Austriasat,C:0,f:8
-4291:00c00000:0446:0001:25:0:0
-TF1 Séries Films
-p:Canal+ France,C:0,f:8
+p:Canal Digitaal,C:0005,C:0018,f:8
+24c3:00c00000:0446:0001:25:0:0
+BeIN Sport Max 7
+p:CSAT,C:0018,f:8
+24c4:00c00000:0446:0001:25:0:0
+BeIN Sport Max 8
+p:CSAT,C:0018,f:8
+24c5:00c00000:0446:0001:25:0:0
+BeIN Sport Max 9
+p:CSAT,C:0018,f:8
+24c7:00c00000:0446:0001:25:0:0
+Téva HD
+p:Canal+ France,C:0005,C:0018,f:8
+24ca:00c00000:0446:0001:25:0:0
+Union TV
+p:CSAT,C:0018,f:8
+24cc:00c00000:0446:0001:1:0:0
+France 3 Haute-Normandie
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
+24cf:00c00000:0446:0001:25:0:0
+France 3 Lorraine
+p:Canal+ France,C:0005,C:0018,f:8
+24d0:00c00000:0446:0001:25:0:0
+Automoto La Chaine
+p:Canal+ France,C:0005,C:0018,f:8
+24d1:00c00000:0446:0001:25:0:0
+Toute l´Histoire
+p:Canal Digitaal,C:0005,C:0018,f:8
+24d2:00c00000:0446:0001:25:0:0
+BeIN Sport Max 10
+p:CSAT,C:0018,f:8
+24d3:00c00000:0446:0001:25:0:0
+Canal Evenement Metropole
+p:CSAT,C:0018,f:8
+24d4:00c00000:0446:0001:25:0:0
+Dorcel TV HD
+p:Canal Digitaal,C:0005,C:0018,f:8
+2581:00c00000:0448:0001:1:0:0
+France 3 Alsace
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
 2582:00c00000:0448:0001:31:0:0
 BeIN Sport Max 4
 p:Canal+ France,C:0,f:8
@@ -2485,18 +2464,6 @@ BeIN Sport Max 5
 p:Canal+ France,C:0,f:8
 2584:00c00000:0448:0001:25:0:0
 BeIN Sport Max 6
-p:Canal+ France,C:0,f:8
-2585:00c00000:0448:0001:25:0:0
-BeIN Sport Max 7
-p:Canal+ France,C:0,f:8
-2586:00c00000:0448:0001:25:0:0
-BeIN Sport Max 8
-p:Canal+ France,C:0,f:8
-2587:00c00000:0448:0001:25:0:0
-BeIN Sport Max 9
-p:Canal+ France,C:0,f:8
-2588:00c00000:0448:0001:25:0:0
-BeIN Sport Max 10
 p:Canal+ France,C:0,f:8
 2589:00c00000:0448:0001:25:0:0
 Cine+ Festival
@@ -2513,18 +2480,15 @@ p:Canal+ France,C:0,f:8
 258d:00c00000:0448:0001:25:0:0
 Vixen HD
 p:Canal+ France,C:0,f:8
-258e:00c00000:0448:0001:25:0:0
-Union TV
-p:Canal+ France,C:0,f:8
-2590:00c00000:0448:0001:25:0:0
-Novelas TV
-p:Canal+ France,C:0,f:8
+258f:00c00000:0448:0001:25:0:0
+Arte HD
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
 2591:00c00000:0448:0001:25:0:0
 La chaîne Météo HD
 p:Canal+ France,C:0,f:8
 2592:00c00000:0448:0001:25:0:0
-Paramount Channel HD France
-p:Canal+ France,C:0,f:8
+Franceinfo: HD
+p:Canal Digitaal / Canal+ France / TNTSAT,C:0005,C:0018,f:8
 2593:00c00000:0448:0001:25:0:0
 Canal+ Live 3
 p:Canal+ France,C:0,f:8
@@ -2552,33 +2516,18 @@ p:,f:8
 080c:00c00000:0449:0001:1:0:0
 CNN International Europe
 p:,f:8
-21ff:00c00000:044c:0001:1:0:0
-TF1 Séries Films
-p:Canal+ France,C:0,f:8
-2201:00c00000:044c:0001:25:0:0
-TV Breizh HD
-p:Canal+ France,C:0,f:8
-2202:00c00000:044c:0001:25:0:0
-RFM TV HD
-p:Canal+ France,C:0,f:8
-2205:00c00000:044c:0001:25:0:0
-Dorcel TV HD
-p:Canal+ France,C:0,f:8
-2207:00c00000:044c:0001:25:0:0
-Golf+ HD
-p:Canal+ France,C:0,f:8
-2208:00c00000:044c:0001:25:0:0
-Planète+ A&E HD
-p:Canal+ France,C:0,f:8
-220d:00c00000:044c:0001:25:0:0
-Franceinfo: HD
-p:Canal+ France,C:0,f:8
+2649:00c00000:044a:0001:25:0:0
+Pink X HD
+p:CSAT,C:0018,f:8
 2711:00c00000:044c:0001:25:0:0
 Canal+ Live 1
 p:Canal+ France,C:0,f:8
 2712:00c00000:044c:0001:25:0:0
 A la Une HD
 p:Canal+ France,f:8
+2713:00c00000:044c:0001:25:0:0
+6ter
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
 2714:00c00000:044c:0001:25:0:0
 Polar+
 p:Canal+ France,C:0,f:8
@@ -2597,24 +2546,21 @@ p:Canal+ France,C:0,f:8
 2719:00c00000:044c:0001:25:0:0
 Man X
 p:Canal+ France,C:0,f:8
-271a:00c00000:044c:0001:25:0:0
-Téva HD
-p:Canal+ France,C:0,f:8
-271b:00c00000:044c:0001:25:0:0
-Pink X HD
-p:Canal+ France,C:0,f:8
-271c:00c00000:044c:0001:25:0:0
-Canal Evenement Metropole
-p:Canal+ France,C:0,f:8
 271d:00c00000:044c:0001:25:0:0
 Canal+ Live 2
 p:Canal+ France,C:0,f:8
 271e:00c00000:044c:0001:25:0:0
 Europe 2 Pop TV
 p:Canal+ France,C:0,f:8
+271f:00c00000:044c:0001:1:0:0
+France 3 Poitou-Charentes
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
 2720:00c00000:044c:0001:25:0:0
 Europe 1 TV
 p:Canal+ France,f:8
+2722:00c00000:044c:0001:1:0:0
+France 3 Nantes
+p:Canal+ France / TNTSAT,C:0005,C:0018,f:8
 2723:00c00000:044c:0001:1:0:0
 RMC Sport 1 HD
 p:Canal+ France,C:0,f:8
@@ -2666,9 +2612,6 @@ p:Austriasat,C:0,f:8
 103f:00c00000:0451:0035:2:0:0
 NRJ
 p:TeleSat,C:0,f:8
-1040:00c00000:0451:0035:25:0:0
-Current Time Ukraine
-p:M7 Group,f:8
 445c:00c00000:0453:0001:1:0:0
 Sat 1
 p:ProSiebenSat.1,f:8
@@ -2774,9 +2717,6 @@ p:SES ASTRA,f:8
 6f79:00c00000:0457:0001:1:0:0
 Sexy Girls TV
 p:phabvision,f:8
-3138:00c00000:0459:0001:1:0:0
-MBS - Test2
-p:MB Satellite,f:8
 313c:00c00000:0459:0001:1:0:0
 Telegold
 p:MB Satellite,f:8
@@ -2792,9 +2732,6 @@ p:MB Satellite,f:8
 3160:00c00000:0459:0001:1:0:0
 Sexy Treff TV
 p:phabvision,c:0000e2,c:0300e2,f:8,c:19008c
-3163:00c00000:0459:0001:1:0:0
-ALT Sendersuchlauf starten!!
-p:MB Satellite,f:8
 316e:00c00000:0459:0001:2:0:0
 ffn
 p:MB Satellite,f:8
@@ -2857,19 +2794,19 @@ EWTN katholisches TV HD
 p:FFmpeg,f:8
 29cc:00c00000:045c:0001:25:0:0
 Just Fishing HD
-p:HD +,C:0,f:8
+p:HD +,C:0009,C:0018,f:8
 29d0:00c00000:045c:0001:25:0:0
 Crime Time HD
-p:HD +,C:0,f:8
+p:HD +,C:0009,C:0018,f:8
 29d1:00c00000:045c:0001:25:0:0
 Serien+ HD
-p:HD +,C:0,f:8
+p:HD +,C:0009,C:0018,f:8
 29d2:00c00000:045c:0001:25:0:0
 Deluxe Lounge HD
-p:HD +,C:0,f:8
+p:HD +,C:1830,C:1842,C:1843,C:1860,C:186a,C:186d,f:8
 29d3:00c00000:045c:0001:25:0:0
 Höhenrausch HD
-p:HD +,C:0,f:8
+p:HD +,C:098c,C:098d,C:09f0,C:1830,C:1842,C:1843,C:1860,C:186a,C:186d,C:4af4,C:4b64,f:8
 6e92:00c00000:04b1:0001:1:0:0
 Astra Vision
 p:,f:8
@@ -2888,33 +2825,12 @@ p:ARD Digital,f:8
 6ee1:00c00000:04b1:0001:1:0:0
 Radio Bremen TV
 p:ARD Digital,f:8
-11fc:00c00000:2b5c:013e:1:0:0
-Museum 4K
-p:Austriasat,C:0,f:8
-11ff:00c00000:2b5c:013e:1:0:0
-GEB TV
-p:,f:8
 03e8:00c0adae:0001:0001:2:0:0
 DLF USI2
 p:MB Satellite,f:8
 07d0:00c0adae:0001:0001:2:0:0
 DLFK USI2
 p:MB Satellite,f:8
-7853:00c0cd7a:03f8:0000:25:0:0
-Movistar Golf HD
-p:Movistar+,C:0018,f:8
-7854:00c0cd7a:03f8:0000:25:0:0
-Caza y Pesca HD
-p:Movistar+,C:0018,f:8
-7855:00c0cd7a:03f8:0000:25:0:0
-Movistar Deportes 1 HD
-p:Movistar+,C:0018,f:8
-7857:00c0cd7a:03f8:0000:25:0:0
-Movistar Vamos 3 HD
-p:Movistar+,C:0018,f:8
-785f:00c0cd7a:03f8:0000:25:0:0
-Movistar+ Documentales HD
-p:Movistar+,C:0018,f:8
 end
-# 87 transponders and 884 services.
+# 86 transponders and 857 services.
 # Created by E-Channelizer v26.0.0.714 - https://www.echannelizer.com
